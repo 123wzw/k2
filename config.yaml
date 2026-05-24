@@ -1,0 +1,33 @@
+local_mqtt:
+  broker: "tcp://localhost:1883"
+  client_id: "mqtt_bridge_local"
+  username: ""
+  password: ""
+  topic: "sensor/#"
+  qos: 1
+
+remote_mqtt:
+  broker: "tcp://remote-broker:1883"
+  client_id: "mqtt_bridge_remote"
+  username: ""
+  password: ""
+  qos: 1
+
+postgresql:
+  host: "localhost"
+  port: 5432
+  user: "postgres"
+  password: "postgres"
+  dbname: "sensor_db"
+  sslmode: "disable"
+
+rule_script_path: "rules.lua"
+rule_script_reload: true
+
+redis:
+  addr: "localhost:6379"
+  password: ""
+  db: 0
+
+http:
+  addr: ":8080"
